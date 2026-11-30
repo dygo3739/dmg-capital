@@ -7,13 +7,13 @@
       "timeframe": "weekly",
       "starting_capital": 100000.0,
       "total_return_pct": 2565.41,
-      "cagr_pct": 44.47,
+      "cagr_pct": 44.36,
       "sharpe_ratio": 0.88,
       "max_drawdown_pct": 64.68,
       "final_value": 2665408.31,
       "current_value": 2665408.31,
       "total_return_dollar": 2565408.31,
-      "btc_bah_pct": 319.41,
+      "btc_bah_pct": 293.51,
       "btc_equity_curve": [
         {
           "date": "2018-01-05",
@@ -1869,23 +1869,27 @@
         },
         {
           "date": "2026-11-20",
-          "value": 419411.42
+          "value": 404138.55
+        },
+        {
+          "date": "2026-11-27",
+          "value": 393514.35
         }
       ],
-      "n_weeks": 464,
+      "n_weeks": 465,
       "n_buy_stocks": 0,
       "n_universe": 10,
       "n_weeks_crypto": 246,
       "n_weeks_paxg": 90,
-      "n_weeks_usdt": 128,
-      "return_1y": -0.05,
-      "return_3y": 200.49,
-      "return_5y": 208.16,
+      "n_weeks_usdt": 129,
+      "return_1y": -1.22,
+      "return_3y": 172.43,
+      "return_5y": 211.76,
       "return_10y": null,
-      "bah_return_1y": -30.8,
-      "bah_return_3y": 65.43,
-      "bah_return_5y": 9.52,
-      "bah_return_10y": 8339.98,
+      "bah_return_1y": -37.1,
+      "bah_return_3y": 34.32,
+      "bah_return_5y": 2.7,
+      "bah_return_10y": 7583.87,
       "equity_curve": [
         {
           "date": "2018-01-05",
@@ -8562,6 +8566,16 @@
         },
         {
           "date": "2026-11-20",
+          "value": 2665408.31,
+          "btc_signal": "SELL",
+          "paxg_signal": "SELL",
+          "defensive": null,
+          "buy_tickers": [],
+          "n_universe": 10,
+          "cash_pct": 100.0
+        },
+        {
+          "date": "2026-11-27",
           "value": 2665408.31,
           "btc_signal": "SELL",
           "paxg_signal": "SELL",
@@ -15505,6 +15519,11 @@
           "date": "2026-11-20",
           "action": "HOLD",
           "note": "No changes \u2014 100% USDT"
+        },
+        {
+          "date": "2026-11-27",
+          "action": "HOLD",
+          "note": "No changes \u2014 100% USDT"
         }
       ],
       "current_signals": {
@@ -15523,5 +15542,5 @@
       "current_holdings": []
     }
   ],
-  "generated": "2026-11-23T15:46:38.438132+00:00"
+  "generated": "2026-11-30T16:41:54.871731+00:00"
 }
