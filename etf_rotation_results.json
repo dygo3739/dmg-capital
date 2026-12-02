@@ -1,29 +1,30 @@
 {
   "summary": {
     "start_date": "2014-09-01",
-    "end_date": "2026-09-01",
-    "months": 145,
+    "end_date": "2026-11-01",
+    "months": 147,
     "start_capital": 100000,
-    "end_value": 488571.4,
-    "total_return": 388.57,
-    "cagr": 14.03,
-    "sharpe": 0.926,
-    "max_drawdown": -20.96,
-    "n_trades": 369,
-    "spy_return": 372.37,
-    "spy_cagr": 13.71,
-    "btc_return": 21493.27,
-    "btc_cagr": 56.02
+    "end_value": 457848.64,
+    "total_return": 357.85,
+    "cagr": 13.22,
+    "sharpe": 0.898,
+    "max_drawdown": -21.53,
+    "n_trades": 448,
+    "spy_return": 353.97,
+    "spy_cagr": 13.14,
+    "btc_return": 15286.12,
+    "btc_cagr": 50.85
   },
   "time_in_asset": {
-    "SPY": 71.7,
-    "EEM": 59.3,
-    "TLT": 51.0,
-    "SHY": 68.3,
-    "GLD": 65.5,
-    "IWM": 60.0,
-    "BTC-USD": 64.8,
-    "DJP": 53.8,
+    "SPY": 71.4,
+    "QQQ": 74.1,
+    "EEM": 59.2,
+    "TLT": 50.3,
+    "SHY": 67.3,
+    "GLD": 64.6,
+    "IWM": 60.5,
+    "BTC-USD": 63.9,
+    "DJP": 54.4,
     "CASH": 1.4
   },
   "equity_curve": [
@@ -32,15 +33,17 @@
       "value": 99900.0,
       "holdings": [
         "SPY",
+        "QQQ",
         "EEM",
         "TLT"
       ]
     },
     {
       "date": "2014-10-01",
-      "value": 101891.52,
+      "value": 102002.17,
       "holdings": [
         "SPY",
+        "QQQ",
         "EEM",
         "TLT",
         "SHY"
@@ -48,9 +51,10 @@
     },
     {
       "date": "2014-11-01",
-      "value": 102981.11,
+      "value": 103802.31,
       "holdings": [
         "SPY",
+        "QQQ",
         "EEM",
         "TLT",
         "SHY"
@@ -58,17 +62,19 @@
     },
     {
       "date": "2014-12-01",
-      "value": 102493.57,
+      "value": 102892.25,
       "holdings": [
         "SPY",
+        "QQQ",
         "TLT"
       ]
     },
     {
       "date": "2015-01-01",
-      "value": 105793.51,
+      "value": 104319.46,
       "holdings": [
         "SPY",
+        "QQQ",
         "TLT",
         "SHY",
         "GLD"
@@ -76,9 +82,10 @@
     },
     {
       "date": "2015-02-01",
-      "value": 104017.77,
+      "value": 104425.18,
       "holdings": [
         "SPY",
+        "QQQ",
         "TLT",
         "SHY",
         "GLD"
@@ -86,8 +93,9 @@
     },
     {
       "date": "2015-03-01",
-      "value": 103173.64,
+      "value": 103187.91,
       "holdings": [
+        "QQQ",
         "IWM",
         "TLT",
         "SHY"
@@ -95,8 +103,9 @@
     },
     {
       "date": "2015-04-01",
-      "value": 100922.39,
+      "value": 101942.55,
       "holdings": [
+        "QQQ",
         "EEM",
         "TLT",
         "SHY"
@@ -104,16 +113,18 @@
     },
     {
       "date": "2015-05-01",
-      "value": 98559.95,
+      "value": 100673.73,
       "holdings": [
+        "QQQ",
         "TLT",
         "SHY"
       ]
     },
     {
       "date": "2015-06-01",
-      "value": 96375.94,
+      "value": 98287.5,
       "holdings": [
+        "QQQ",
         "IWM",
         "TLT",
         "SHY"
@@ -121,28 +132,29 @@
     },
     {
       "date": "2015-07-01",
-      "value": 97301.21,
+      "value": 100063.78,
       "holdings": [
+        "QQQ",
         "SHY"
       ]
     },
     {
       "date": "2015-08-01",
-      "value": 97253.01,
+      "value": 96431.44,
       "holdings": [
         "SHY"
       ]
     },
     {
       "date": "2015-09-01",
-      "value": 97539.94,
+      "value": 96715.93,
       "holdings": [
         "SHY"
       ]
     },
     {
       "date": "2015-10-01",
-      "value": 97207.47,
+      "value": 96386.28,
       "holdings": [
         "SHY",
         "GLD"
@@ -150,21 +162,21 @@
     },
     {
       "date": "2015-11-01",
-      "value": 93612.66,
+      "value": 92821.84,
       "holdings": [
         "BTC-USD"
       ]
     },
     {
       "date": "2015-12-01",
-      "value": 106822.89,
+      "value": 105920.47,
       "holdings": [
         "BTC-USD"
       ]
     },
     {
       "date": "2016-01-01",
-      "value": 91307.54,
+      "value": 90536.19,
       "holdings": [
         "TLT",
         "SHY",
@@ -173,7 +185,7 @@
     },
     {
       "date": "2016-02-01",
-      "value": 95697.29,
+      "value": 94888.85,
       "holdings": [
         "TLT",
         "SHY",
@@ -183,7 +195,7 @@
     },
     {
       "date": "2016-03-01",
-      "value": 94576.65,
+      "value": 93777.67,
       "holdings": [
         "TLT",
         "SHY",
@@ -193,7 +205,7 @@
     },
     {
       "date": "2016-04-01",
-      "value": 97072.24,
+      "value": 96252.18,
       "holdings": [
         "TLT",
         "SHY",
@@ -203,7 +215,7 @@
     },
     {
       "date": "2016-05-01",
-      "value": 99047.06,
+      "value": 98210.32,
       "holdings": [
         "SPY",
         "IWM",
@@ -216,7 +228,7 @@
     },
     {
       "date": "2016-06-01",
-      "value": 105956.1,
+      "value": 105060.98,
       "holdings": [
         "SPY",
         "IWM",
@@ -229,9 +241,10 @@
     },
     {
       "date": "2016-07-01",
-      "value": 105469.98,
+      "value": 104578.96,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -243,9 +256,10 @@
     },
     {
       "date": "2016-08-01",
-      "value": 103966.14,
+      "value": 103375.53,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -257,9 +271,10 @@
     },
     {
       "date": "2016-09-01",
-      "value": 105492.73,
+      "value": 104980.93,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -271,9 +286,10 @@
     },
     {
       "date": "2016-10-01",
-      "value": 105465.57,
+      "value": 104782.12,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -285,9 +301,10 @@
     },
     {
       "date": "2016-11-01",
-      "value": 105539.63,
+      "value": 104875.2,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -296,9 +313,10 @@
     },
     {
       "date": "2016-12-01",
-      "value": 113212.99,
+      "value": 111427.31,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -307,9 +325,10 @@
     },
     {
       "date": "2017-01-01",
-      "value": 115258.24,
+      "value": 114029.58,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -318,9 +337,10 @@
     },
     {
       "date": "2017-02-01",
-      "value": 122635.12,
+      "value": 120912.63,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -330,9 +350,10 @@
     },
     {
       "date": "2017-03-01",
-      "value": 120834.44,
+      "value": 119740.99,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -342,9 +363,10 @@
     },
     {
       "date": "2017-04-01",
-      "value": 126143.61,
+      "value": 124672.19,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -355,9 +377,10 @@
     },
     {
       "date": "2017-05-01",
-      "value": 138504.27,
+      "value": 135936.58,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -367,9 +390,10 @@
     },
     {
       "date": "2017-06-01",
-      "value": 140809.63,
+      "value": 137387.94,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "BTC-USD"
@@ -377,9 +401,10 @@
     },
     {
       "date": "2017-07-01",
-      "value": 148269.19,
+      "value": 144981.88,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -390,9 +415,10 @@
     },
     {
       "date": "2017-08-01",
-      "value": 162671.86,
+      "value": 157643.61,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -404,9 +430,10 @@
     },
     {
       "date": "2017-09-01",
-      "value": 161215.68,
+      "value": 156302.63,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -416,9 +443,10 @@
     },
     {
       "date": "2017-10-01",
-      "value": 176607.1,
+      "value": 170121.81,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -428,9 +456,10 @@
     },
     {
       "date": "2017-11-01",
-      "value": 200949.56,
+      "value": 190763.83,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -441,9 +470,10 @@
     },
     {
       "date": "2017-12-01",
-      "value": 215264.64,
+      "value": 202798.42,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -454,9 +484,10 @@
     },
     {
       "date": "2018-01-01",
-      "value": 209382.55,
+      "value": 199961.09,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -466,9 +497,10 @@
     },
     {
       "date": "2018-02-01",
-      "value": 203853.89,
+      "value": 195066.17,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -478,9 +510,10 @@
     },
     {
       "date": "2018-03-01",
-      "value": 191847.62,
+      "value": 184088.05,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -490,9 +523,10 @@
     },
     {
       "date": "2018-04-01",
-      "value": 199724.6,
+      "value": 190672.8,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -502,9 +536,10 @@
     },
     {
       "date": "2018-05-01",
-      "value": 196040.44,
+      "value": 189199.09,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "GLD",
@@ -514,9 +549,10 @@
     },
     {
       "date": "2018-06-01",
-      "value": 188215.52,
+      "value": 183064.65,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "DJP",
         "BTC-USD"
@@ -524,48 +560,52 @@
     },
     {
       "date": "2018-07-01",
-      "value": 197340.77,
+      "value": 192615.02,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM"
       ]
     },
     {
       "date": "2018-08-01",
-      "value": 204334.28,
+      "value": 200741.41,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "SHY"
       ]
     },
     {
       "date": "2018-09-01",
-      "value": 203058.26,
+      "value": 199659.93,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "SHY"
       ]
     },
     {
       "date": "2018-10-01",
-      "value": 190735.6,
+      "value": 186187.33,
       "holdings": [
         "SPY",
+        "QQQ",
         "SHY"
       ]
     },
     {
       "date": "2018-11-01",
-      "value": 192482.38,
+      "value": 187035.89,
       "holdings": [
         "SHY"
       ]
     },
     {
       "date": "2018-12-01",
-      "value": 193557.33,
+      "value": 188080.42,
       "holdings": [
         "TLT",
         "SHY"
@@ -573,7 +613,7 @@
     },
     {
       "date": "2019-01-01",
-      "value": 194166.73,
+      "value": 188672.63,
       "holdings": [
         "TLT",
         "SHY"
@@ -581,7 +621,7 @@
     },
     {
       "date": "2019-02-01",
-      "value": 192527.52,
+      "value": 187079.72,
       "holdings": [
         "TLT",
         "SHY",
@@ -590,7 +630,7 @@
     },
     {
       "date": "2019-03-01",
-      "value": 195480.6,
+      "value": 189949.27,
       "holdings": [
         "TLT",
         "SHY",
@@ -599,8 +639,9 @@
     },
     {
       "date": "2019-04-01",
-      "value": 193443.32,
+      "value": 187969.65,
       "holdings": [
+        "QQQ",
         "EEM",
         "TLT",
         "SHY",
@@ -609,7 +650,7 @@
     },
     {
       "date": "2019-05-01",
-      "value": 194016.45,
+      "value": 185254.03,
       "holdings": [
         "TLT",
         "SHY",
@@ -619,7 +660,7 @@
     },
     {
       "date": "2019-06-01",
-      "value": 209036.01,
+      "value": 199595.29,
       "holdings": [
         "TLT",
         "SHY",
@@ -629,7 +670,7 @@
     },
     {
       "date": "2019-07-01",
-      "value": 205419.08,
+      "value": 196141.69,
       "holdings": [
         "SPY",
         "TLT",
@@ -640,7 +681,7 @@
     },
     {
       "date": "2019-08-01",
-      "value": 210989.22,
+      "value": 201460.24,
       "holdings": [
         "SPY",
         "TLT",
@@ -651,7 +692,7 @@
     },
     {
       "date": "2019-09-01",
-      "value": 203546.49,
+      "value": 194353.67,
       "holdings": [
         "SPY",
         "TLT",
@@ -662,9 +703,10 @@
     },
     {
       "date": "2019-10-01",
-      "value": 208461.75,
+      "value": 199046.92,
       "holdings": [
         "SPY",
+        "QQQ",
         "EEM",
         "TLT",
         "SHY",
@@ -674,9 +716,10 @@
     },
     {
       "date": "2019-11-01",
-      "value": 201854.06,
+      "value": 194736.99,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -687,9 +730,10 @@
     },
     {
       "date": "2019-12-01",
-      "value": 204060.26,
+      "value": 197494.81,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -700,9 +744,10 @@
     },
     {
       "date": "2020-01-01",
-      "value": 202166.91,
+      "value": 196590.7,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -713,9 +758,10 @@
     },
     {
       "date": "2020-02-01",
-      "value": 195507.29,
+      "value": 189389.54,
       "holdings": [
         "SPY",
+        "QQQ",
         "TLT",
         "SHY",
         "GLD",
@@ -724,8 +770,9 @@
     },
     {
       "date": "2020-03-01",
-      "value": 183324.95,
+      "value": 177197.01,
       "holdings": [
+        "QQQ",
         "TLT",
         "SHY",
         "GLD"
@@ -733,8 +780,9 @@
     },
     {
       "date": "2020-04-01",
-      "value": 188673.53,
+      "value": 187707.65,
       "holdings": [
+        "QQQ",
         "TLT",
         "SHY",
         "GLD"
@@ -742,8 +790,9 @@
     },
     {
       "date": "2020-05-01",
-      "value": 188853.88,
+      "value": 191091.78,
       "holdings": [
+        "QQQ",
         "TLT",
         "SHY",
         "GLD",
@@ -752,8 +801,9 @@
     },
     {
       "date": "2020-06-01",
-      "value": 188745.92,
+      "value": 192986.64,
       "holdings": [
+        "QQQ",
         "EEM",
         "TLT",
         "SHY",
@@ -763,9 +813,10 @@
     },
     {
       "date": "2020-07-01",
-      "value": 206258.97,
+      "value": 210202.69,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -776,9 +827,10 @@
     },
     {
       "date": "2020-08-01",
-      "value": 210120.81,
+      "value": 216522.18,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -789,9 +841,10 @@
     },
     {
       "date": "2020-09-01",
-      "value": 203870.75,
+      "value": 209209.36,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -803,9 +856,10 @@
     },
     {
       "date": "2020-10-01",
-      "value": 210713.08,
+      "value": 214742.93,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -817,9 +871,10 @@
     },
     {
       "date": "2020-11-01",
-      "value": 234445.73,
+      "value": 238921.03,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -831,9 +886,10 @@
     },
     {
       "date": "2020-12-01",
-      "value": 264730.32,
+      "value": 267721.95,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -844,9 +900,10 @@
     },
     {
       "date": "2021-01-01",
-      "value": 272618.22,
+      "value": 274789.35,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -857,9 +914,10 @@
     },
     {
       "date": "2021-02-01",
-      "value": 292194.89,
+      "value": 292000.7,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -868,9 +926,10 @@
     },
     {
       "date": "2021-03-01",
-      "value": 311635.78,
+      "value": 309026.18,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -879,9 +938,10 @@
     },
     {
       "date": "2021-04-01",
-      "value": 320675.06,
+      "value": 319479.42,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -890,9 +950,10 @@
     },
     {
       "date": "2021-05-01",
-      "value": 297722.2,
+      "value": 299734.97,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -901,9 +962,10 @@
     },
     {
       "date": "2021-06-01",
-      "value": 298940.19,
+      "value": 303992.95,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -912,9 +974,10 @@
     },
     {
       "date": "2021-07-01",
-      "value": 304511.12,
+      "value": 310207.01,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -923,9 +986,10 @@
     },
     {
       "date": "2021-08-01",
-      "value": 315317.24,
+      "value": 321594.58,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -934,9 +998,10 @@
     },
     {
       "date": "2021-09-01",
-      "value": 307701.3,
+      "value": 311898.83,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
@@ -945,9 +1010,10 @@
     },
     {
       "date": "2021-10-01",
-      "value": 339841.29,
+      "value": 342920.81,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "DJP",
         "BTC-USD"
@@ -955,9 +1021,10 @@
     },
     {
       "date": "2021-11-01",
-      "value": 321906.6,
+      "value": 329339.55,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "TLT",
         "DJP",
@@ -966,9 +1033,10 @@
     },
     {
       "date": "2021-12-01",
-      "value": 314877.67,
+      "value": 323868.39,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "DJP",
         "BTC-USD"
@@ -976,15 +1044,16 @@
     },
     {
       "date": "2022-01-01",
-      "value": 299746.19,
+      "value": 303649.1,
       "holdings": [
         "SPY",
+        "QQQ",
         "DJP"
       ]
     },
     {
       "date": "2022-02-01",
-      "value": 305706.43,
+      "value": 302950.65,
       "holdings": [
         "SPY",
         "GLD",
@@ -993,7 +1062,7 @@
     },
     {
       "date": "2022-03-01",
-      "value": 319111.74,
+      "value": 316235.12,
       "holdings": [
         "GLD",
         "DJP"
@@ -1001,70 +1070,70 @@
     },
     {
       "date": "2022-04-01",
-      "value": 322468.14,
+      "value": 319561.27,
       "holdings": [
         "DJP"
       ]
     },
     {
       "date": "2022-05-01",
-      "value": 329652.67,
+      "value": 326681.03,
       "holdings": [
         "DJP"
       ]
     },
     {
       "date": "2022-06-01",
-      "value": 290722.58,
+      "value": 288101.87,
       "holdings": [
         "DJP"
       ]
     },
     {
       "date": "2022-07-01",
-      "value": 302585.41,
+      "value": 299857.77,
       "holdings": [
         "DJP"
       ]
     },
     {
       "date": "2022-08-01",
-      "value": 302084.15,
+      "value": 299361.03,
       "holdings": [
         "DJP"
       ]
     },
     {
       "date": "2022-09-01",
-      "value": 274933.34,
+      "value": 272454.96,
       "holdings": [
         "DJP"
       ]
     },
     {
       "date": "2022-10-01",
-      "value": 279749.31,
+      "value": 277227.53,
       "holdings": [
         "CASH"
       ]
     },
     {
       "date": "2022-11-01",
-      "value": 279469.56,
+      "value": 276950.3,
       "holdings": [
         "EEM"
       ]
     },
     {
       "date": "2022-12-01",
-      "value": 271554.64,
+      "value": 269106.7,
       "holdings": [
         "GLD"
       ]
     },
     {
       "date": "2023-01-01",
-      "value": 286620.07,
+      "value": 284036.32,
       "holdings": [
         "IWM",
         "SHY",
@@ -1073,15 +1142,16 @@
     },
     {
       "date": "2023-02-01",
-      "value": 278796.31,
+      "value": 276283.07,
       "holdings": [
         "CASH"
       ]
     },
     {
       "date": "2023-03-01",
-      "value": 278517.51,
+      "value": 276006.78,
       "holdings": [
+        "QQQ",
         "SHY",
         "GLD",
         "BTC-USD"
@@ -1089,9 +1159,10 @@
     },
     {
       "date": "2023-04-01",
-      "value": 280733.55,
+      "value": 278169.6,
       "holdings": [
         "SPY",
+        "QQQ",
         "SHY",
         "GLD",
         "BTC-USD"
@@ -1099,9 +1170,10 @@
     },
     {
       "date": "2023-05-01",
-      "value": 275861.43,
+      "value": 277961.22,
       "holdings": [
         "SPY",
+        "QQQ",
         "SHY",
         "GLD",
         "BTC-USD"
@@ -1109,9 +1181,10 @@
     },
     {
       "date": "2023-06-01",
-      "value": 284404.8,
+      "value": 289485.29,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "SHY",
         "GLD",
@@ -1120,9 +1193,10 @@
     },
     {
       "date": "2023-07-01",
-      "value": 288311.22,
+      "value": 294561.03,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1132,9 +1206,10 @@
     },
     {
       "date": "2023-08-01",
-      "value": 276064.02,
+      "value": 283211.82,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1144,9 +1219,10 @@
     },
     {
       "date": "2023-09-01",
-      "value": 268623.83,
+      "value": 274511.68,
       "holdings": [
         "SPY",
+        "QQQ",
         "SHY",
         "GLD",
         "BTC-USD"
@@ -1154,9 +1230,10 @@
     },
     {
       "date": "2023-10-01",
-      "value": 287927.94,
+      "value": 292092.03,
       "holdings": [
         "SPY",
+        "QQQ",
         "SHY",
         "GLD",
         "BTC-USD"
@@ -1164,9 +1241,10 @@
     },
     {
       "date": "2023-11-01",
-      "value": 302492.38,
+      "value": 310464.19,
       "holdings": [
         "SPY",
+        "QQQ",
         "EEM",
         "SHY",
         "GLD",
@@ -1175,9 +1253,10 @@
     },
     {
       "date": "2023-12-01",
-      "value": 315525.65,
+      "value": 324393.17,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1188,9 +1267,10 @@
     },
     {
       "date": "2024-01-01",
-      "value": 311272.91,
+      "value": 321305.14,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1201,9 +1281,10 @@
     },
     {
       "date": "2024-02-01",
-      "value": 336781.51,
+      "value": 346433.76,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1214,9 +1295,10 @@
     },
     {
       "date": "2024-03-01",
-      "value": 356344.71,
+      "value": 364586.86,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1227,9 +1309,10 @@
     },
     {
       "date": "2024-04-01",
-      "value": 337360.08,
+      "value": 345498.82,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1240,9 +1323,10 @@
     },
     {
       "date": "2024-05-01",
-      "value": 350079.15,
+      "value": 359461.68,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1254,9 +1338,10 @@
     },
     {
       "date": "2024-06-01",
-      "value": 349273.85,
+      "value": 361310.87,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1268,9 +1353,10 @@
     },
     {
       "date": "2024-07-01",
-      "value": 357917.61,
+      "value": 368402.96,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1281,9 +1367,10 @@
     },
     {
       "date": "2024-08-01",
-      "value": 356884.13,
+      "value": 367980.5,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1294,9 +1381,10 @@
     },
     {
       "date": "2024-09-01",
-      "value": 368116.22,
+      "value": 379221.52,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1308,9 +1396,10 @@
     },
     {
       "date": "2024-10-01",
-      "value": 369123.77,
+      "value": 379779.83,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1322,9 +1411,10 @@
     },
     {
       "date": "2024-11-01",
-      "value": 394204.98,
+      "value": 404981.94,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1336,9 +1426,10 @@
     },
     {
       "date": "2024-12-01",
-      "value": 382269.23,
+      "value": 394163.77,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1349,9 +1440,10 @@
     },
     {
       "date": "2025-01-01",
-      "value": 397986.56,
+      "value": 409410.27,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1362,9 +1454,10 @@
     },
     {
       "date": "2025-02-01",
-      "value": 385688.3,
+      "value": 396855.72,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1376,9 +1469,10 @@
     },
     {
       "date": "2025-03-01",
-      "value": 384608.05,
+      "value": 392441.1,
       "holdings": [
         "SPY",
+        "QQQ",
         "EEM",
         "TLT",
         "SHY",
@@ -1389,7 +1483,7 @@
     },
     {
       "date": "2025-04-01",
-      "value": 390704.9,
+      "value": 398470.25,
       "holdings": [
         "EEM",
         "TLT",
@@ -1401,7 +1495,7 @@
     },
     {
       "date": "2025-05-01",
-      "value": 397054.22,
+      "value": 404945.8,
       "holdings": [
         "EEM",
         "SHY",
@@ -1412,9 +1506,10 @@
     },
     {
       "date": "2025-06-01",
-      "value": 406642.16,
+      "value": 414724.3,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1426,9 +1521,10 @@
     },
     {
       "date": "2025-07-01",
-      "value": 411822.18,
+      "value": 420537.1,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1440,9 +1536,10 @@
     },
     {
       "date": "2025-08-01",
-      "value": 418536.02,
+      "value": 427073.81,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1454,9 +1551,10 @@
     },
     {
       "date": "2025-09-01",
-      "value": 438228.31,
+      "value": 447487.61,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1468,9 +1566,10 @@
     },
     {
       "date": "2025-10-01",
-      "value": 445074.4,
+      "value": 456094.17,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1482,9 +1581,10 @@
     },
     {
       "date": "2025-11-01",
-      "value": 440338.17,
+      "value": 450875.75,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1495,9 +1595,10 @@
     },
     {
       "date": "2025-12-01",
-      "value": 440831.31,
+      "value": 450940.0,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1508,9 +1609,10 @@
     },
     {
       "date": "2026-01-01",
-      "value": 466402.3,
+      "value": 474538.98,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1521,9 +1623,10 @@
     },
     {
       "date": "2026-02-01",
-      "value": 480232.16,
+      "value": 485601.02,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1534,7 +1637,7 @@
     },
     {
       "date": "2026-03-01",
-      "value": 464402.26,
+      "value": 467803.8,
       "holdings": [
         "SPY",
         "IWM",
@@ -1547,9 +1650,10 @@
     },
     {
       "date": "2026-04-01",
-      "value": 488163.63,
+      "value": 492103.21,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1559,9 +1663,10 @@
     },
     {
       "date": "2026-05-01",
-      "value": 496474.41,
+      "value": 506558.54,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1572,9 +1677,10 @@
     },
     {
       "date": "2026-06-01",
-      "value": 484262.85,
+      "value": 495562.0,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "TLT",
@@ -1585,9 +1691,10 @@
     },
     {
       "date": "2026-07-01",
-      "value": 479390.53,
+      "value": 486937.67,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1596,9 +1703,10 @@
     },
     {
       "date": "2026-08-01",
-      "value": 495441.16,
+      "value": 503917.53,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "SHY",
@@ -1607,13 +1715,33 @@
     },
     {
       "date": "2026-09-01",
-      "value": 488571.4,
+      "value": 500733.19,
       "holdings": [
         "SPY",
+        "QQQ",
         "IWM",
         "EEM",
         "DJP",
         "BTC-USD"
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "value": 480202.78,
+      "holdings": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "EEM",
+        "DJP"
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "value": 457848.64,
+      "holdings": [
+        "IWM",
+        "DJP"
       ]
     }
   ],
@@ -1623,27 +1751,40 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 161.4469,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2014-09",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 90.3179,
+      "weight_pct": 25.0
     },
     {
       "date": "2014-09",
       "action": "BUY",
       "ticker": "EEM",
       "price": 31.9122,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
     },
     {
       "date": "2014-09",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 82.8452,
-      "weight_pct": 33.3
+      "price": 82.498,
+      "weight_pct": 25.0
     },
     {
       "date": "2014-10",
       "action": "SELL",
       "ticker": "SPY",
       "price": 165.2491
+    },
+    {
+      "date": "2014-10",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 92.7041
     },
     {
       "date": "2014-10",
@@ -1655,41 +1796,54 @@
       "date": "2014-10",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 85.1803
+      "price": 84.8233
     },
     {
       "date": "2014-10",
       "action": "BUY",
       "ticker": "SPY",
       "price": 165.2491,
-      "weight_pct": 25.0
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2014-10",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 92.7041,
+      "weight_pct": 20.0
     },
     {
       "date": "2014-10",
       "action": "BUY",
       "ticker": "EEM",
       "price": 32.3653,
-      "weight_pct": 25.0
+      "weight_pct": 20.0
     },
     {
       "date": "2014-10",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 85.1803,
-      "weight_pct": 25.0
+      "price": 84.8233,
+      "weight_pct": 20.0
     },
     {
       "date": "2014-10",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 67.9317,
-      "weight_pct": 25.0
+      "price": 67.7206,
+      "weight_pct": 20.0
     },
     {
       "date": "2014-12",
       "action": "SELL",
       "ticker": "SPY",
       "price": 169.3581
+    },
+    {
+      "date": "2014-12",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 94.7472
     },
     {
       "date": "2014-12",
@@ -1701,27 +1855,34 @@
       "date": "2014-12",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 90.5596
+      "price": 90.1801
     },
     {
       "date": "2014-12",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 67.8042
+      "price": 67.5933
     },
     {
       "date": "2014-12",
       "action": "BUY",
       "ticker": "SPY",
       "price": 169.3581,
-      "weight_pct": 50.0
+      "weight_pct": 33.3
+    },
+    {
+      "date": "2014-12",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 94.7472,
+      "weight_pct": 33.3
     },
     {
       "date": "2014-12",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 90.5596,
-      "weight_pct": 50.0
+      "price": 90.1801,
+      "weight_pct": 33.3
     },
     {
       "date": "2015-01",
@@ -1732,36 +1893,49 @@
     {
       "date": "2015-01",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 92.7742
+    },
+    {
+      "date": "2015-01",
+      "action": "SELL",
       "ticker": "TLT",
-      "price": 99.4487
+      "price": 99.0319
     },
     {
       "date": "2015-01",
       "action": "BUY",
       "ticker": "SPY",
       "price": 164.3402,
-      "weight_pct": 25.0
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2015-01",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 92.7742,
+      "weight_pct": 20.0
     },
     {
       "date": "2015-01",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 99.4487,
-      "weight_pct": 25.0
+      "price": 99.0319,
+      "weight_pct": 20.0
     },
     {
       "date": "2015-01",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.2297,
-      "weight_pct": 25.0
+      "price": 68.0175,
+      "weight_pct": 20.0
     },
     {
       "date": "2015-01",
       "action": "BUY",
       "ticker": "GLD",
       "price": 123.45,
-      "weight_pct": 25.0
+      "weight_pct": 20.0
     },
     {
       "date": "2015-03",
@@ -1772,14 +1946,20 @@
     {
       "date": "2015-03",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 97.1265
+    },
+    {
+      "date": "2015-03",
+      "action": "SELL",
       "ticker": "TLT",
-      "price": 94.3637
+      "price": 93.9683
     },
     {
       "date": "2015-03",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.2008
+      "price": 67.9888
     },
     {
       "date": "2015-03",
@@ -1790,62 +1970,88 @@
     {
       "date": "2015-03",
       "action": "BUY",
+      "ticker": "QQQ",
+      "price": 97.1265,
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2015-03",
+      "action": "BUY",
       "ticker": "IWM",
       "price": 107.2807,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
     },
     {
       "date": "2015-03",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 94.3637,
-      "weight_pct": 33.3
+      "price": 93.9683,
+      "weight_pct": 25.0
     },
     {
       "date": "2015-03",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.2008,
-      "weight_pct": 33.3
+      "price": 67.9888,
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2015-04",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 98.9936
     },
     {
       "date": "2015-04",
       "action": "SELL",
       "ticker": "IWM",
-      "price": 104.5291
+      "price": 104.529
     },
     {
       "date": "2015-04",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 91.1316
+      "price": 90.7496
     },
     {
       "date": "2015-04",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.2225
+      "price": 68.0104
+    },
+    {
+      "date": "2015-04",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 98.9936,
+      "weight_pct": 25.0
     },
     {
       "date": "2015-04",
       "action": "BUY",
       "ticker": "EEM",
       "price": 33.3994,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
     },
     {
       "date": "2015-04",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 91.1316,
-      "weight_pct": 33.3
+      "price": 90.7496,
+      "weight_pct": 25.0
     },
     {
       "date": "2015-04",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.2225,
-      "weight_pct": 33.3
+      "price": 68.0104,
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2015-05",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 101.2194
     },
     {
       "date": "2015-05",
@@ -1857,60 +2063,86 @@
       "date": "2015-05",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 88.9695
+      "price": 88.5966
     },
     {
       "date": "2015-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.2507
+      "price": 68.0384
+    },
+    {
+      "date": "2015-05",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 101.2194,
+      "weight_pct": 33.3
     },
     {
       "date": "2015-05",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 88.9695,
-      "weight_pct": 50.0
+      "price": 88.5966,
+      "weight_pct": 33.3
     },
     {
       "date": "2015-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.2507,
-      "weight_pct": 50.0
+      "price": 68.0384,
+      "weight_pct": 33.3
+    },
+    {
+      "date": "2015-06",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 98.7051
     },
     {
       "date": "2015-06",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 85.3467
+      "price": 84.989
     },
     {
       "date": "2015-06",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.2724
+      "price": 68.0602
+    },
+    {
+      "date": "2015-06",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 98.7051,
+      "weight_pct": 25.0
     },
     {
       "date": "2015-06",
       "action": "BUY",
       "ticker": "IWM",
       "price": 107.7034,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
     },
     {
       "date": "2015-06",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 85.3467,
-      "weight_pct": 33.3
+      "price": 84.989,
+      "weight_pct": 25.0
     },
     {
       "date": "2015-06",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.2724,
-      "weight_pct": 33.3
+      "price": 68.0602,
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2015-07",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 103.2038
     },
     {
       "date": "2015-07",
@@ -1922,32 +2154,58 @@
       "date": "2015-07",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 89.2265
+      "price": 88.8526
     },
     {
       "date": "2015-07",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.303
+      "price": 68.0906
+    },
+    {
+      "date": "2015-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 103.2038,
+      "weight_pct": 50.0
     },
     {
       "date": "2015-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.303,
+      "price": 68.0906,
+      "weight_pct": 50.0
+    },
+    {
+      "date": "2015-08",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 96.1607
+    },
+    {
+      "date": "2015-08",
+      "action": "SELL",
+      "ticker": "SHY",
+      "price": 68.0569
+    },
+    {
+      "date": "2015-08",
+      "action": "BUY",
+      "ticker": "SHY",
+      "price": 68.0569,
       "weight_pct": 100.0
     },
     {
       "date": "2015-10",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.3739
+      "price": 68.1613
     },
     {
       "date": "2015-10",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.3739,
+      "price": 68.1613,
       "weight_pct": 50.0
     },
     {
@@ -1961,7 +2219,7 @@
       "date": "2015-11",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.1973
+      "price": 67.9852
     },
     {
       "date": "2015-11",
@@ -1986,14 +2244,14 @@
       "date": "2016-01",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 93.8956,
+      "price": 93.5021,
       "weight_pct": 40.0
     },
     {
       "date": "2016-01",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.5395,
+      "price": 68.3265,
       "weight_pct": 40.0
     },
     {
@@ -2007,13 +2265,13 @@
       "date": "2016-02",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 96.7932
+      "price": 96.3875
     },
     {
       "date": "2016-02",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.6163
+      "price": 68.403
     },
     {
       "date": "2016-02",
@@ -2025,14 +2283,14 @@
       "date": "2016-02",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 96.7932,
+      "price": 96.3875,
       "weight_pct": 26.7
     },
     {
       "date": "2016-02",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.6163,
+      "price": 68.403,
       "weight_pct": 26.7
     },
     {
@@ -2053,13 +2311,13 @@
       "date": "2016-05",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 96.7637
+      "price": 96.3582
     },
     {
       "date": "2016-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.6541
+      "price": 68.4407
     },
     {
       "date": "2016-05",
@@ -2091,14 +2349,14 @@
       "date": "2016-05",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 96.7637,
+      "price": 96.3582,
       "weight_pct": 14.3
     },
     {
       "date": "2016-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.6541,
+      "price": 68.4407,
       "weight_pct": 14.3
     },
     {
@@ -2138,13 +2396,13 @@
       "date": "2016-07",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 105.649
+      "price": 105.2062
     },
     {
       "date": "2016-07",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 69.0354
+      "price": 68.8208
     },
     {
       "date": "2016-07",
@@ -2169,62 +2427,75 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 184.4876,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
+    },
+    {
+      "date": "2016-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 107.4134,
+      "weight_pct": 11.1
     },
     {
       "date": "2016-07",
       "action": "BUY",
       "ticker": "IWM",
       "price": 106.5338,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2016-07",
       "action": "BUY",
       "ticker": "EEM",
       "price": 29.0835,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2016-07",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 105.649,
-      "weight_pct": 12.5
+      "price": 105.2062,
+      "weight_pct": 11.1
     },
     {
       "date": "2016-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 69.0354,
-      "weight_pct": 12.5
+      "price": 68.8208,
+      "weight_pct": 11.1
     },
     {
       "date": "2016-07",
       "action": "BUY",
       "ticker": "GLD",
       "price": 128.98,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2016-07",
       "action": "BUY",
       "ticker": "DJP",
       "price": 23.16,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2016-07",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 624.681,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2016-11",
       "action": "SELL",
       "ticker": "SPY",
       "price": 188.2035
+    },
+    {
+      "date": "2016-11",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 109.8038
     },
     {
       "date": "2016-11",
@@ -2242,13 +2513,13 @@
       "date": "2016-11",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 90.3992
+      "price": 90.0202
     },
     {
       "date": "2016-11",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.6062
+      "price": 68.3928
     },
     {
       "date": "2016-11",
@@ -2273,41 +2544,54 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 188.2035,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2016-11",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 109.8038,
+      "weight_pct": 16.7
     },
     {
       "date": "2016-11",
       "action": "BUY",
       "ticker": "IWM",
       "price": 116.1283,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2016-11",
       "action": "BUY",
       "ticker": "EEM",
       "price": 28.5132,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2016-11",
       "action": "BUY",
       "ticker": "DJP",
       "price": 23.65,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2016-11",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 745.691,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2017-02",
       "action": "SELL",
       "ticker": "SPY",
       "price": 203.1346
+    },
+    {
+      "date": "2017-02",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 121.8631
     },
     {
       "date": "2017-02",
@@ -2338,48 +2622,61 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 203.1346,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2017-02",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 121.8631,
+      "weight_pct": 14.3
     },
     {
       "date": "2017-02",
       "action": "BUY",
       "ticker": "IWM",
       "price": 122.1272,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-02",
       "action": "BUY",
       "ticker": "EEM",
       "price": 30.8621,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-02",
       "action": "BUY",
       "ticker": "GLD",
       "price": 119.23,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-02",
       "action": "BUY",
       "ticker": "DJP",
       "price": 24.26,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-02",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 1179.97,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-04",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 205.4073
+      "price": 205.4074
+    },
+    {
+      "date": "2017-04",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 127.7237
     },
     {
       "date": "2017-04",
@@ -2415,56 +2712,69 @@
       "date": "2017-04",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 205.4073,
-      "weight_pct": 14.3
+      "price": 205.4074,
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2017-04",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 127.7237,
+      "weight_pct": 12.5
     },
     {
       "date": "2017-04",
       "action": "BUY",
       "ticker": "IWM",
       "price": 123.5629,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-04",
       "action": "BUY",
       "ticker": "EEM",
       "price": 32.5437,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-04",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.9268,
-      "weight_pct": 14.3
+      "price": 68.7125,
+      "weight_pct": 12.5
     },
     {
       "date": "2017-04",
       "action": "BUY",
       "ticker": "GLD",
       "price": 120.77,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-04",
       "action": "BUY",
       "ticker": "DJP",
       "price": 23.08,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-04",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 1347.89,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-05",
       "action": "SELL",
       "ticker": "SPY",
       "price": 208.3063
+    },
+    {
+      "date": "2017-05",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 132.7015
     },
     {
       "date": "2017-05",
@@ -2482,7 +2792,7 @@
       "date": "2017-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.9773
+      "price": 68.7629
     },
     {
       "date": "2017-05",
@@ -2507,48 +2817,61 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 208.3063,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2017-05",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 132.7015,
+      "weight_pct": 14.3
     },
     {
       "date": "2017-05",
       "action": "BUY",
       "ticker": "IWM",
       "price": 121.1282,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-05",
       "action": "BUY",
       "ticker": "EEM",
       "price": 33.4698,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 68.9773,
-      "weight_pct": 16.7
+      "price": 68.7629,
+      "weight_pct": 14.3
     },
     {
       "date": "2017-05",
       "action": "BUY",
       "ticker": "GLD",
       "price": 120.62,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-05",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 2286.4099,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-06",
       "action": "SELL",
       "ticker": "SPY",
       "price": 209.6342
+    },
+    {
+      "date": "2017-06",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 129.6255
     },
     {
       "date": "2017-06",
@@ -2566,7 +2889,7 @@
       "date": "2017-06",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 68.9235
+      "price": 68.7092
     },
     {
       "date": "2017-06",
@@ -2585,21 +2908,28 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 209.6342,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2017-06",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 129.6255,
+      "weight_pct": 20.0
     },
     {
       "date": "2017-06",
       "action": "BUY",
       "ticker": "IWM",
       "price": 125.2156,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2017-06",
       "action": "BUY",
       "ticker": "EEM",
       "price": 33.7799,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2017-06",
@@ -2612,7 +2942,13 @@
       "date": "2017-07",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 213.943
+      "price": 213.9431
+    },
+    {
+      "date": "2017-07",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 134.8901
     },
     {
       "date": "2017-07",
@@ -2636,62 +2972,75 @@
       "date": "2017-07",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 213.943,
-      "weight_pct": 14.3
+      "price": 213.9431,
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2017-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 134.8901,
+      "weight_pct": 12.5
     },
     {
       "date": "2017-07",
       "action": "BUY",
       "ticker": "IWM",
       "price": 126.283,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-07",
       "action": "BUY",
       "ticker": "EEM",
       "price": 35.7468,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 69.0517,
-      "weight_pct": 14.3
+      "price": 68.837,
+      "weight_pct": 12.5
     },
     {
       "date": "2017-07",
       "action": "BUY",
       "ticker": "GLD",
       "price": 120.75,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-07",
       "action": "BUY",
       "ticker": "DJP",
       "price": 23.27,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-07",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 2875.3401,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-08",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 214.5673
+      "price": 214.5672
+    },
+    {
+      "date": "2017-08",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 137.6871
     },
     {
       "date": "2017-08",
       "action": "SELL",
       "ticker": "IWM",
-      "price": 124.6946
+      "price": 124.6945
     },
     {
       "date": "2017-08",
@@ -2703,7 +3052,7 @@
       "date": "2017-08",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 69.1914
+      "price": 68.9763
     },
     {
       "date": "2017-08",
@@ -2727,57 +3076,64 @@
       "date": "2017-08",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 214.5673,
-      "weight_pct": 12.5
+      "price": 214.5672,
+      "weight_pct": 11.1
+    },
+    {
+      "date": "2017-08",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 137.6871,
+      "weight_pct": 11.1
     },
     {
       "date": "2017-08",
       "action": "BUY",
       "ticker": "IWM",
-      "price": 124.6946,
-      "weight_pct": 12.5
+      "price": 124.6945,
+      "weight_pct": 11.1
     },
     {
       "date": "2017-08",
       "action": "BUY",
       "ticker": "EEM",
       "price": 36.5875,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2017-08",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 98.0984,
-      "weight_pct": 12.5
+      "price": 97.6872,
+      "weight_pct": 11.1
     },
     {
       "date": "2017-08",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 69.1914,
-      "weight_pct": 12.5
+      "price": 68.9763,
+      "weight_pct": 11.1
     },
     {
       "date": "2017-08",
       "action": "BUY",
       "ticker": "GLD",
       "price": 125.82,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2017-08",
       "action": "BUY",
       "ticker": "DJP",
       "price": 23.31,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2017-08",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 4703.3901,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2017-09",
@@ -2788,8 +3144,14 @@
     {
       "date": "2017-09",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 137.2806
+    },
+    {
+      "date": "2017-09",
+      "action": "SELL",
       "ticker": "IWM",
-      "price": 132.5555
+      "price": 132.5554
     },
     {
       "date": "2017-09",
@@ -2801,13 +3163,13 @@
       "date": "2017-09",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 95.8196
+      "price": 95.418
     },
     {
       "date": "2017-09",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 69.0622
+      "price": 68.8475
     },
     {
       "date": "2017-09",
@@ -2832,42 +3194,49 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 218.8907,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2017-09",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 137.2806,
+      "weight_pct": 14.3
     },
     {
       "date": "2017-09",
       "action": "BUY",
       "ticker": "IWM",
-      "price": 132.5555,
-      "weight_pct": 16.7
+      "price": 132.5554,
+      "weight_pct": 14.3
     },
     {
       "date": "2017-09",
       "action": "BUY",
       "ticker": "EEM",
       "price": 36.5711,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-09",
       "action": "BUY",
       "ticker": "GLD",
       "price": 121.58,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-09",
       "action": "BUY",
       "ticker": "DJP",
       "price": 23.26,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-09",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 4338.71,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2017-11",
@@ -2878,8 +3247,14 @@
     {
       "date": "2017-11",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 146.4357
+    },
+    {
+      "date": "2017-11",
+      "action": "SELL",
       "ticker": "IWM",
-      "price": 137.4487
+      "price": 137.4486
     },
     {
       "date": "2017-11",
@@ -2910,55 +3285,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 230.8968,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2017-11",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 146.4357,
+      "weight_pct": 12.5
     },
     {
       "date": "2017-11",
       "action": "BUY",
       "ticker": "IWM",
-      "price": 137.4487,
-      "weight_pct": 14.3
+      "price": 137.4486,
+      "weight_pct": 12.5
     },
     {
       "date": "2017-11",
       "action": "BUY",
       "ticker": "EEM",
       "price": 37.6239,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-11",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 96.4945,
-      "weight_pct": 14.3
+      "price": 96.0901,
+      "weight_pct": 12.5
     },
     {
       "date": "2017-11",
       "action": "BUY",
       "ticker": "GLD",
       "price": 121.1,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-11",
       "action": "BUY",
       "ticker": "DJP",
       "price": 23.69,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2017-11",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 10233.5996,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2018-01",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 246.8682
+      "price": 246.8681
+    },
+    {
+      "date": "2018-01",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 160.2198
     },
     {
       "date": "2018-01",
@@ -2976,7 +3364,7 @@
       "date": "2018-01",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 95.0452
+      "price": 94.6468
     },
     {
       "date": "2018-01",
@@ -3000,49 +3388,62 @@
       "date": "2018-01",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 246.8682,
-      "weight_pct": 16.7
+      "price": 246.8681,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2018-01",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 160.2198,
+      "weight_pct": 14.3
     },
     {
       "date": "2018-01",
       "action": "BUY",
       "ticker": "IWM",
       "price": 140.403,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2018-01",
       "action": "BUY",
       "ticker": "EEM",
       "price": 42.2786,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2018-01",
       "action": "BUY",
       "ticker": "GLD",
       "price": 127.65,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2018-01",
       "action": "BUY",
       "ticker": "DJP",
       "price": 25.02,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2018-01",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 10221.0996,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2018-06",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 239.5905
+      "price": 239.5904
+    },
+    {
+      "date": "2018-06",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 162.9593
     },
     {
       "date": "2018-06",
@@ -3078,22 +3479,29 @@
       "date": "2018-06",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 239.5905,
-      "weight_pct": 26.7
+      "price": 239.5904,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2018-06",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 162.9593,
+      "weight_pct": 20.0
     },
     {
       "date": "2018-06",
       "action": "BUY",
       "ticker": "IWM",
       "price": 147.3963,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2018-06",
       "action": "BUY",
       "ticker": "DJP",
       "price": 24.35,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2018-06",
@@ -3106,7 +3514,13 @@
       "date": "2018-07",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 248.4665
+      "price": 248.4664
+    },
+    {
+      "date": "2018-07",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 167.5163
     },
     {
       "date": "2018-07",
@@ -3130,21 +3544,34 @@
       "date": "2018-07",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 248.4665,
-      "weight_pct": 50.0
+      "price": 248.4664,
+      "weight_pct": 33.3
+    },
+    {
+      "date": "2018-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 167.5163,
+      "weight_pct": 33.3
     },
     {
       "date": "2018-07",
       "action": "BUY",
       "ticker": "IWM",
       "price": 149.8269,
-      "weight_pct": 50.0
+      "weight_pct": 33.3
     },
     {
       "date": "2018-08",
       "action": "SELL",
       "ticker": "SPY",
       "price": 256.3974
+    },
+    {
+      "date": "2018-08",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 177.1998
     },
     {
       "date": "2018-08",
@@ -3157,53 +3584,73 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 256.3974,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2018-08",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 177.1998,
+      "weight_pct": 25.0
     },
     {
       "date": "2018-08",
       "action": "BUY",
       "ticker": "IWM",
       "price": 156.2853,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
     },
     {
       "date": "2018-08",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 69.0467,
-      "weight_pct": 33.3
+      "price": 68.832,
+      "weight_pct": 25.0
     },
     {
       "date": "2018-10",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 240.0984
+      "price": 240.0983
+    },
+    {
+      "date": "2018-10",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 161.5121
     },
     {
       "date": "2018-10",
       "action": "SELL",
       "ticker": "IWM",
-      "price": 135.8786
+      "price": 135.8785
     },
     {
       "date": "2018-10",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 69.0535
+      "price": 68.8388
     },
     {
       "date": "2018-10",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 240.0984,
-      "weight_pct": 50.0
+      "price": 240.0983,
+      "weight_pct": 33.3
+    },
+    {
+      "date": "2018-10",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 161.5121,
+      "weight_pct": 33.3
     },
     {
       "date": "2018-10",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 69.0535,
-      "weight_pct": 50.0
+      "price": 68.8388,
+      "weight_pct": 33.3
     },
     {
       "date": "2018-11",
@@ -3214,60 +3661,66 @@
     {
       "date": "2018-11",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 161.0841
+    },
+    {
+      "date": "2018-11",
+      "action": "SELL",
       "ticker": "SHY",
-      "price": 69.3166
+      "price": 69.1011
     },
     {
       "date": "2018-11",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 69.3166,
+      "price": 69.1011,
       "weight_pct": 100.0
     },
     {
       "date": "2018-12",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 69.8433
+      "price": 69.6262
     },
     {
       "date": "2018-12",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 96.66,
+      "price": 96.2549,
       "weight_pct": 50.0
     },
     {
       "date": "2018-12",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 69.8433,
+      "price": 69.6262,
       "weight_pct": 50.0
     },
     {
       "date": "2019-02",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 95.6905
+      "price": 95.2894
     },
     {
       "date": "2019-02",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 70.079
+      "price": 69.8611
     },
     {
       "date": "2019-02",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 95.6905,
+      "price": 95.2894,
       "weight_pct": 33.3
     },
     {
       "date": "2019-02",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 70.079,
+      "price": 69.8611,
       "weight_pct": 33.3
     },
     {
@@ -3281,13 +3734,13 @@
       "date": "2019-04",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 99.0105
+      "price": 98.5956
     },
     {
       "date": "2019-04",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 70.6476
+      "price": 70.428
     },
     {
       "date": "2019-04",
@@ -3298,30 +3751,43 @@
     {
       "date": "2019-04",
       "action": "BUY",
+      "ticker": "QQQ",
+      "price": 181.1121,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2019-04",
+      "action": "BUY",
       "ticker": "EEM",
       "price": 37.1843,
-      "weight_pct": 25.0
+      "weight_pct": 20.0
     },
     {
       "date": "2019-04",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 99.0105,
-      "weight_pct": 25.0
+      "price": 98.5956,
+      "weight_pct": 20.0
     },
     {
       "date": "2019-04",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 70.6476,
-      "weight_pct": 25.0
+      "price": 70.428,
+      "weight_pct": 20.0
     },
     {
       "date": "2019-04",
       "action": "BUY",
       "ticker": "GLD",
       "price": 121.2,
-      "weight_pct": 25.0
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2019-05",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 166.2153
     },
     {
       "date": "2019-05",
@@ -3333,13 +3799,13 @@
       "date": "2019-05",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 105.7821
+      "price": 105.3388
     },
     {
       "date": "2019-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 71.1576
+      "price": 70.9363
     },
     {
       "date": "2019-05",
@@ -3351,14 +3817,14 @@
       "date": "2019-05",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 105.7821,
+      "price": 105.3388,
       "weight_pct": 26.7
     },
     {
       "date": "2019-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 71.1576,
+      "price": 70.9363,
       "weight_pct": 26.7
     },
     {
@@ -3379,13 +3845,13 @@
       "date": "2019-07",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 107.0611
+      "price": 106.6124
     },
     {
       "date": "2019-07",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 71.4399
+      "price": 71.2178
     },
     {
       "date": "2019-07",
@@ -3403,21 +3869,21 @@
       "date": "2019-07",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 267.8814,
+      "price": 267.8813,
       "weight_pct": 20.0
     },
     {
       "date": "2019-07",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 107.0611,
+      "price": 106.6124,
       "weight_pct": 20.0
     },
     {
       "date": "2019-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 71.4399,
+      "price": 71.2178,
       "weight_pct": 20.0
     },
     {
@@ -3438,19 +3904,19 @@
       "date": "2019-10",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 274.4569
+      "price": 274.4568
     },
     {
       "date": "2019-10",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 114.4162
+      "price": 113.9367
     },
     {
       "date": "2019-10",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 72.1268
+      "price": 71.9026
     },
     {
       "date": "2019-10",
@@ -3468,49 +3934,62 @@
       "date": "2019-10",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 274.4569,
-      "weight_pct": 16.7
+      "price": 274.4568,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2019-10",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 189.1138,
+      "weight_pct": 14.3
     },
     {
       "date": "2019-10",
       "action": "BUY",
       "ticker": "EEM",
       "price": 36.3165,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2019-10",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 114.4162,
-      "weight_pct": 16.7
+      "price": 113.9367,
+      "weight_pct": 14.3
     },
     {
       "date": "2019-10",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 72.1268,
-      "weight_pct": 16.7
+      "price": 71.9026,
+      "weight_pct": 14.3
     },
     {
       "date": "2019-10",
       "action": "BUY",
       "ticker": "GLD",
       "price": 142.43,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2019-10",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 9199.585,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2019-11",
       "action": "SELL",
       "ticker": "SPY",
       "price": 284.3918
+    },
+    {
+      "date": "2019-11",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 196.8097
     },
     {
       "date": "2019-11",
@@ -3522,13 +4001,13 @@
       "date": "2019-11",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 113.9504
+      "price": 113.4728
     },
     {
       "date": "2019-11",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 72.0928
+      "price": 71.8687
     },
     {
       "date": "2019-11",
@@ -3547,61 +4026,74 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 284.3918,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2019-11",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 196.8097,
+      "weight_pct": 12.5
     },
     {
       "date": "2019-11",
       "action": "BUY",
       "ticker": "IWM",
       "price": 148.4329,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2019-11",
       "action": "BUY",
       "ticker": "EEM",
       "price": 36.2823,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2019-11",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 113.9504,
-      "weight_pct": 14.3
+      "price": 113.4728,
+      "weight_pct": 12.5
     },
     {
       "date": "2019-11",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 72.0928,
-      "weight_pct": 14.3
+      "price": 71.8687,
+      "weight_pct": 12.5
     },
     {
       "date": "2019-11",
       "action": "BUY",
       "ticker": "GLD",
       "price": 137.86,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2019-11",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 7569.6299,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2019-12",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 292.655
+      "price": 292.6549
+    },
+    {
+      "date": "2019-12",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 204.4584
     },
     {
       "date": "2019-12",
       "action": "SELL",
       "ticker": "IWM",
-      "price": 152.569
+      "price": 152.5691
     },
     {
       "date": "2019-12",
@@ -3613,13 +4105,13 @@
       "date": "2019-12",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 110.3069
+      "price": 109.8446
     },
     {
       "date": "2019-12",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 72.2045
+      "price": 71.9801
     },
     {
       "date": "2019-12",
@@ -3637,56 +4129,69 @@
       "date": "2019-12",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 292.655,
-      "weight_pct": 14.3
+      "price": 292.6549,
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2019-12",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 204.4584,
+      "weight_pct": 12.5
     },
     {
       "date": "2019-12",
       "action": "BUY",
       "ticker": "IWM",
-      "price": 152.569,
-      "weight_pct": 14.3
+      "price": 152.5691,
+      "weight_pct": 12.5
     },
     {
       "date": "2019-12",
       "action": "BUY",
       "ticker": "EEM",
       "price": 39.0871,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2019-12",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 110.3069,
-      "weight_pct": 14.3
+      "price": 109.8446,
+      "weight_pct": 12.5
     },
     {
       "date": "2019-12",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 72.2045,
-      "weight_pct": 14.3
+      "price": 71.9801,
+      "weight_pct": 12.5
     },
     {
       "date": "2019-12",
       "action": "BUY",
       "ticker": "GLD",
       "price": 142.9,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2019-12",
       "action": "BUY",
       "ticker": "DJP",
       "price": 22.84,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-01",
       "action": "SELL",
       "ticker": "SPY",
       "price": 292.5367
+    },
+    {
+      "date": "2020-01",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 210.6707
     },
     {
       "date": "2020-01",
@@ -3704,13 +4209,13 @@
       "date": "2020-01",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 118.7907
+      "price": 118.2929
     },
     {
       "date": "2020-01",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 72.6226
+      "price": 72.3969
     },
     {
       "date": "2020-01",
@@ -3729,55 +4234,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 292.5367,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2020-01",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 210.6707,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-01",
       "action": "BUY",
       "ticker": "IWM",
       "price": 147.8355,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-01",
       "action": "BUY",
       "ticker": "EEM",
       "price": 36.6828,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-01",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 118.7907,
-      "weight_pct": 14.3
+      "price": 118.2929,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-01",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 72.6226,
-      "weight_pct": 14.3
+      "price": 72.3969,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-01",
       "action": "BUY",
       "ticker": "GLD",
       "price": 149.33,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-01",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 9350.5293,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-02",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 269.3778
+      "price": 269.3777
+    },
+    {
+      "date": "2020-02",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 197.9095
     },
     {
       "date": "2020-02",
@@ -3795,13 +4313,13 @@
       "date": "2020-02",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 126.6624
+      "price": 126.1315
     },
     {
       "date": "2020-02",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 73.2593
+      "price": 73.0315
     },
     {
       "date": "2020-02",
@@ -3819,54 +4337,67 @@
       "date": "2020-02",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 269.3778,
-      "weight_pct": 20.0
+      "price": 269.3777,
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2020-02",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 197.9095,
+      "weight_pct": 16.7
     },
     {
       "date": "2020-02",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 126.6624,
-      "weight_pct": 20.0
+      "price": 126.1315,
+      "weight_pct": 16.7
     },
     {
       "date": "2020-02",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 73.2593,
-      "weight_pct": 20.0
+      "price": 73.0315,
+      "weight_pct": 16.7
     },
     {
       "date": "2020-02",
       "action": "BUY",
       "ticker": "GLD",
       "price": 148.38,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2020-02",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 8599.5088,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2020-03",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 235.7403
+      "price": 235.7402
+    },
+    {
+      "date": "2020-03",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 183.4901
     },
     {
       "date": "2020-03",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 134.7393
+      "price": 134.1745
     },
     {
       "date": "2020-03",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.1706
+      "price": 73.94
     },
     {
       "date": "2020-03",
@@ -3883,35 +4414,48 @@
     {
       "date": "2020-03",
       "action": "BUY",
+      "ticker": "QQQ",
+      "price": 183.4901,
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2020-03",
+      "action": "BUY",
       "ticker": "TLT",
-      "price": 134.7393,
-      "weight_pct": 33.3
+      "price": 134.1745,
+      "weight_pct": 25.0
     },
     {
       "date": "2020-03",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 74.1706,
-      "weight_pct": 33.3
+      "price": 73.94,
+      "weight_pct": 25.0
     },
     {
       "date": "2020-03",
       "action": "BUY",
       "ticker": "GLD",
       "price": 148.05,
-      "weight_pct": 33.3
+      "weight_pct": 25.0
+    },
+    {
+      "date": "2020-05",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 224.891
     },
     {
       "date": "2020-05",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 133.9787
+      "price": 133.4172
     },
     {
       "date": "2020-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.3146
+      "price": 74.0835
     },
     {
       "date": "2020-05",
@@ -3922,23 +4466,30 @@
     {
       "date": "2020-05",
       "action": "BUY",
+      "ticker": "QQQ",
+      "price": 224.891,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2020-05",
+      "action": "BUY",
       "ticker": "TLT",
-      "price": 133.9787,
-      "weight_pct": 26.7
+      "price": 133.4172,
+      "weight_pct": 20.0
     },
     {
       "date": "2020-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 74.3146,
-      "weight_pct": 26.7
+      "price": 74.0835,
+      "weight_pct": 20.0
     },
     {
       "date": "2020-05",
       "action": "BUY",
       "ticker": "GLD",
       "price": 162.91,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2020-05",
@@ -3950,14 +4501,20 @@
     {
       "date": "2020-06",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 239.0292
+    },
+    {
+      "date": "2020-06",
+      "action": "SELL",
       "ticker": "TLT",
-      "price": 134.4297
+      "price": 133.8663
     },
     {
       "date": "2020-06",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.3317
+      "price": 74.1006
     },
     {
       "date": "2020-06",
@@ -3974,37 +4531,50 @@
     {
       "date": "2020-06",
       "action": "BUY",
+      "ticker": "QQQ",
+      "price": 239.0292,
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2020-06",
+      "action": "BUY",
       "ticker": "EEM",
       "price": 35.0381,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2020-06",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 134.4297,
-      "weight_pct": 20.0
+      "price": 133.8663,
+      "weight_pct": 16.7
     },
     {
       "date": "2020-06",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 74.3317,
-      "weight_pct": 20.0
+      "price": 74.1006,
+      "weight_pct": 16.7
     },
     {
       "date": "2020-06",
       "action": "BUY",
       "ticker": "GLD",
       "price": 167.37,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2020-06",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 9137.9932,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2020-07",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 256.5895
     },
     {
       "date": "2020-07",
@@ -4016,13 +4586,13 @@
       "date": "2020-07",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 140.3918
+      "price": 139.8035
     },
     {
       "date": "2020-07",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.4013
+      "price": 74.1699
     },
     {
       "date": "2020-07",
@@ -4041,61 +4611,74 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 299.9521,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2020-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 256.5895,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-07",
       "action": "BUY",
       "ticker": "IWM",
       "price": 136.6924,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-07",
       "action": "BUY",
       "ticker": "EEM",
       "price": 37.9295,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-07",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 140.3918,
-      "weight_pct": 14.3
+      "price": 139.8035,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 74.4013,
-      "weight_pct": 14.3
+      "price": 74.1699,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-07",
       "action": "BUY",
       "ticker": "GLD",
       "price": 185.43,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-07",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 11323.4668,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-09",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 308.8724
+      "price": 308.8725
+    },
+    {
+      "date": "2020-09",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 268.2224
     },
     {
       "date": "2020-09",
       "action": "SELL",
       "ticker": "IWM",
-      "price": 139.476
+      "price": 139.4761
     },
     {
       "date": "2020-09",
@@ -4107,13 +4690,13 @@
       "date": "2020-09",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 134.338
+      "price": 133.7749
     },
     {
       "date": "2020-09",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.3832
+      "price": 74.1519
     },
     {
       "date": "2020-09",
@@ -4131,63 +4714,76 @@
       "date": "2020-09",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 308.8724,
-      "weight_pct": 12.5
+      "price": 308.8725,
+      "weight_pct": 11.1
+    },
+    {
+      "date": "2020-09",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 268.2224,
+      "weight_pct": 11.1
     },
     {
       "date": "2020-09",
       "action": "BUY",
       "ticker": "IWM",
-      "price": 139.476,
-      "weight_pct": 12.5
+      "price": 139.4761,
+      "weight_pct": 11.1
     },
     {
       "date": "2020-09",
       "action": "BUY",
       "ticker": "EEM",
       "price": 38.6304,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2020-09",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 134.338,
-      "weight_pct": 12.5
+      "price": 133.7749,
+      "weight_pct": 11.1
     },
     {
       "date": "2020-09",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 74.3832,
-      "weight_pct": 12.5
+      "price": 74.1519,
+      "weight_pct": 11.1
     },
     {
       "date": "2020-09",
       "action": "BUY",
       "ticker": "GLD",
       "price": 177.12,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2020-09",
       "action": "BUY",
       "ticker": "DJP",
       "price": 19.48,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2020-09",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 10784.4912,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2020-12",
       "action": "SELL",
       "ticker": "SPY",
       "price": 346.3033
+    },
+    {
+      "date": "2020-12",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 303.4287
     },
     {
       "date": "2020-12",
@@ -4205,13 +4801,13 @@
       "date": "2020-12",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 130.33
+      "price": 129.7838
     },
     {
       "date": "2020-12",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.3953
+      "price": 74.164
     },
     {
       "date": "2020-12",
@@ -4236,55 +4832,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 346.3033,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2020-12",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 303.4287,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-12",
       "action": "BUY",
       "ticker": "IWM",
       "price": 183.1298,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-12",
       "action": "BUY",
       "ticker": "EEM",
       "price": 45.7399,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-12",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 74.3953,
-      "weight_pct": 14.3
+      "price": 74.164,
+      "weight_pct": 12.5
     },
     {
       "date": "2020-12",
       "action": "BUY",
       "ticker": "GLD",
       "price": 178.36,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-12",
       "action": "BUY",
       "ticker": "DJP",
       "price": 21.9,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2020-12",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 29001.7207,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2021-02",
       "action": "SELL",
       "ticker": "SPY",
       "price": 352.3053
+    },
+    {
+      "date": "2021-02",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 303.8156
     },
     {
       "date": "2021-02",
@@ -4302,7 +4911,7 @@
       "date": "2021-02",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.3695
+      "price": 74.1382
     },
     {
       "date": "2021-02",
@@ -4327,41 +4936,54 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 352.3053,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2021-02",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 303.8156,
+      "weight_pct": 16.7
     },
     {
       "date": "2021-02",
       "action": "BUY",
       "ticker": "IWM",
       "price": 203.9124,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2021-02",
       "action": "BUY",
       "ticker": "EEM",
       "price": 47.5634,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2021-02",
       "action": "BUY",
       "ticker": "DJP",
       "price": 24.26,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2021-02",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 45137.7695,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2021-10",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 429.5376
+      "price": 429.5377
+    },
+    {
+      "date": "2021-10",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 374.7406
     },
     {
       "date": "2021-10",
@@ -4391,22 +5013,29 @@
       "date": "2021-10",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 429.5376,
-      "weight_pct": 26.7
+      "price": 429.5377,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2021-10",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 374.7406,
+      "weight_pct": 20.0
     },
     {
       "date": "2021-10",
       "action": "BUY",
       "ticker": "IWM",
       "price": 214.3787,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2021-10",
       "action": "BUY",
       "ticker": "DJP",
       "price": 30.23,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2021-10",
@@ -4419,7 +5048,13 @@
       "date": "2021-11",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 426.0865
+      "price": 426.0863
+    },
+    {
+      "date": "2021-11",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 382.2236
     },
     {
       "date": "2021-11",
@@ -4443,42 +5078,55 @@
       "date": "2021-11",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 426.0865,
-      "weight_pct": 20.0
+      "price": 426.0863,
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2021-11",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 382.2236,
+      "weight_pct": 16.7
     },
     {
       "date": "2021-11",
       "action": "BUY",
       "ticker": "IWM",
       "price": 205.091,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2021-11",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 126.8913,
-      "weight_pct": 20.0
+      "price": 126.3595,
+      "weight_pct": 16.7
     },
     {
       "date": "2021-11",
       "action": "BUY",
       "ticker": "DJP",
       "price": 27.61,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2021-11",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 57005.4258,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2021-12",
       "action": "SELL",
       "ticker": "SPY",
       "price": 445.7919
+    },
+    {
+      "date": "2021-12",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 386.6281
     },
     {
       "date": "2021-12",
@@ -4490,7 +5138,7 @@
       "date": "2021-12",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 124.336
+      "price": 123.8149
     },
     {
       "date": "2021-12",
@@ -4509,21 +5157,28 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 445.7919,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2021-12",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 386.6281,
+      "weight_pct": 20.0
     },
     {
       "date": "2021-12",
       "action": "BUY",
       "ticker": "IWM",
       "price": 209.7497,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2021-12",
       "action": "BUY",
       "ticker": "DJP",
       "price": 28.7,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2021-12",
@@ -4537,6 +5192,12 @@
       "action": "SELL",
       "ticker": "SPY",
       "price": 422.2803
+    },
+    {
+      "date": "2022-01",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 352.8097
     },
     {
       "date": "2022-01",
@@ -4561,20 +5222,33 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 422.2803,
-      "weight_pct": 50.0
+      "weight_pct": 33.3
+    },
+    {
+      "date": "2022-01",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 352.8097,
+      "weight_pct": 33.3
     },
     {
       "date": "2022-01",
       "action": "BUY",
       "ticker": "DJP",
       "price": 31.62,
-      "weight_pct": 50.0
+      "weight_pct": 33.3
     },
     {
       "date": "2022-02",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 409.8158
+      "price": 409.8159
+    },
+    {
+      "date": "2022-02",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 337.018
     },
     {
       "date": "2022-02",
@@ -4586,7 +5260,7 @@
       "date": "2022-02",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 409.8158,
+      "price": 409.8159,
       "weight_pct": 33.3
     },
     {
@@ -4607,7 +5281,7 @@
       "date": "2022-03",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 425.2209
+      "price": 425.221
     },
     {
       "date": "2022-03",
@@ -4697,7 +5371,7 @@
       "date": "2023-01",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 71.548,
+      "price": 71.3256,
       "weight_pct": 33.3
     },
     {
@@ -4717,7 +5391,7 @@
       "date": "2023-02",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 70.9714
+      "price": 70.7508
     },
     {
       "date": "2023-02",
@@ -4728,16 +5402,23 @@
     {
       "date": "2023-03",
       "action": "BUY",
+      "ticker": "QQQ",
+      "price": 314.6625,
+      "weight_pct": 26.7
+    },
+    {
+      "date": "2023-03",
+      "action": "BUY",
       "ticker": "SHY",
-      "price": 72.141,
-      "weight_pct": 40.0
+      "price": 71.9167,
+      "weight_pct": 26.7
     },
     {
       "date": "2023-03",
       "action": "BUY",
       "ticker": "GLD",
       "price": 183.22,
-      "weight_pct": 40.0
+      "weight_pct": 26.7
     },
     {
       "date": "2023-03",
@@ -4749,8 +5430,14 @@
     {
       "date": "2023-04",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 316.2607
+    },
+    {
+      "date": "2023-04",
+      "action": "SELL",
       "ticker": "SHY",
-      "price": 72.317
+      "price": 72.0922
     },
     {
       "date": "2023-04",
@@ -4768,22 +5455,29 @@
       "date": "2023-04",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 398.2345,
-      "weight_pct": 26.7
+      "price": 398.2346,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2023-04",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 316.2607,
+      "weight_pct": 20.0
     },
     {
       "date": "2023-04",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 72.317,
-      "weight_pct": 26.7
+      "price": 72.0922,
+      "weight_pct": 20.0
     },
     {
       "date": "2023-04",
       "action": "BUY",
       "ticker": "GLD",
       "price": 184.8,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2023-04",
@@ -4801,8 +5495,14 @@
     {
       "date": "2023-06",
       "action": "SELL",
+      "ticker": "QQQ",
+      "price": 362.7024
+    },
+    {
+      "date": "2023-06",
+      "action": "SELL",
       "ticker": "SHY",
-      "price": 71.6881
+      "price": 71.4653
     },
     {
       "date": "2023-06",
@@ -4821,41 +5521,54 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 425.9975,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2023-06",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 362.7024,
+      "weight_pct": 16.7
     },
     {
       "date": "2023-06",
       "action": "BUY",
       "ticker": "IWM",
       "price": 180.2907,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2023-06",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 71.6881,
-      "weight_pct": 20.0
+      "price": 71.4653,
+      "weight_pct": 16.7
     },
     {
       "date": "2023-06",
       "action": "BUY",
       "ticker": "GLD",
       "price": 178.27,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2023-06",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 30477.252,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2023-07",
       "action": "SELL",
       "ticker": "SPY",
       "price": 439.9418
+    },
+    {
+      "date": "2023-07",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 376.7031
     },
     {
       "date": "2023-07",
@@ -4867,7 +5580,7 @@
       "date": "2023-07",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 71.9062
+      "price": 71.6826
     },
     {
       "date": "2023-07",
@@ -4886,48 +5599,61 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 439.9418,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2023-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 376.7031,
+      "weight_pct": 14.3
     },
     {
       "date": "2023-07",
       "action": "BUY",
       "ticker": "IWM",
       "price": 191.3044,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2023-07",
       "action": "BUY",
       "ticker": "EEM",
       "price": 39.0595,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2023-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 71.9062,
-      "weight_pct": 16.7
+      "price": 71.6826,
+      "weight_pct": 14.3
     },
     {
       "date": "2023-07",
       "action": "BUY",
       "ticker": "GLD",
       "price": 182.35,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2023-07",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 29230.1113,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2023-09",
       "action": "SELL",
       "ticker": "SPY",
       "price": 412.2626
+    },
+    {
+      "date": "2023-09",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 352.2643
     },
     {
       "date": "2023-09",
@@ -4945,7 +5671,7 @@
       "date": "2023-09",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 72.1442
+      "price": 71.9199
     },
     {
       "date": "2023-09",
@@ -4964,21 +5690,28 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 412.2626,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2023-09",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 352.2643,
+      "weight_pct": 20.0
     },
     {
       "date": "2023-09",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 72.1442,
-      "weight_pct": 26.7
+      "price": 71.9199,
+      "weight_pct": 20.0
     },
     {
       "date": "2023-09",
       "action": "BUY",
       "ticker": "GLD",
       "price": 171.45,
-      "weight_pct": 26.7
+      "weight_pct": 20.0
     },
     {
       "date": "2023-09",
@@ -4991,13 +5724,19 @@
       "date": "2023-11",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 440.1531
+      "price": 440.153
+    },
+    {
+      "date": "2023-11",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 382.3121
     },
     {
       "date": "2023-11",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 73.146
+      "price": 72.9186
     },
     {
       "date": "2023-11",
@@ -5015,42 +5754,55 @@
       "date": "2023-11",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 440.1531,
-      "weight_pct": 20.0
+      "price": 440.153,
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2023-11",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 382.3121,
+      "weight_pct": 16.7
     },
     {
       "date": "2023-11",
       "action": "BUY",
       "ticker": "EEM",
       "price": 36.8342,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2023-11",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 73.146,
-      "weight_pct": 20.0
+      "price": 72.9186,
+      "weight_pct": 16.7
     },
     {
       "date": "2023-11",
       "action": "BUY",
       "ticker": "GLD",
       "price": 188.75,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2023-11",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 37712.7461,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2023-12",
       "action": "SELL",
       "ticker": "SPY",
       "price": 460.2484
+    },
+    {
+      "date": "2023-12",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 403.6717
     },
     {
       "date": "2023-12",
@@ -5062,7 +5814,7 @@
       "date": "2023-12",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 73.9531
+      "price": 73.7232
     },
     {
       "date": "2023-12",
@@ -5081,55 +5833,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 460.2484,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2023-12",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 403.6717,
+      "weight_pct": 12.5
     },
     {
       "date": "2023-12",
       "action": "BUY",
       "ticker": "IWM",
       "price": 194.8485,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2023-12",
       "action": "BUY",
       "ticker": "EEM",
       "price": 38.1475,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2023-12",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 87.8668,
-      "weight_pct": 14.3
+      "price": 87.4986,
+      "weight_pct": 12.5
     },
     {
       "date": "2023-12",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 73.9531,
-      "weight_pct": 14.3
+      "price": 73.7232,
+      "weight_pct": 12.5
     },
     {
       "date": "2023-12",
       "action": "BUY",
       "ticker": "GLD",
       "price": 191.17,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2023-12",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 42265.1875,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-04",
       "action": "SELL",
       "ticker": "SPY",
       "price": 487.5836
+    },
+    {
+      "date": "2024-04",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 419.0799
     },
     {
       "date": "2024-04",
@@ -5147,13 +5912,13 @@
       "date": "2024-04",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 79.1545
+      "price": 78.8227
     },
     {
       "date": "2024-04",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 73.8264
+      "price": 73.5968
     },
     {
       "date": "2024-04",
@@ -5172,55 +5937,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 487.5836,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2024-04",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 419.0799,
+      "weight_pct": 12.5
     },
     {
       "date": "2024-04",
       "action": "BUY",
       "ticker": "IWM",
       "price": 190.6619,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-04",
       "action": "BUY",
       "ticker": "EEM",
       "price": 38.8874,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-04",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 73.8264,
-      "weight_pct": 14.3
+      "price": 73.5968,
+      "weight_pct": 12.5
     },
     {
       "date": "2024-04",
       "action": "BUY",
       "ticker": "GLD",
       "price": 211.87,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-04",
       "action": "BUY",
       "ticker": "DJP",
       "price": 32.01,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-04",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 60636.8555,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-05",
       "action": "SELL",
       "ticker": "SPY",
       "price": 512.2454
+    },
+    {
+      "date": "2024-05",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 444.8609
     },
     {
       "date": "2024-05",
@@ -5238,7 +6016,7 @@
       "date": "2024-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 74.3575
+      "price": 74.1264
     },
     {
       "date": "2024-05",
@@ -5263,62 +6041,75 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 512.2454,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
+    },
+    {
+      "date": "2024-05",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 444.8609,
+      "weight_pct": 11.1
     },
     {
       "date": "2024-05",
       "action": "BUY",
       "ticker": "IWM",
       "price": 200.268,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-05",
       "action": "BUY",
       "ticker": "EEM",
       "price": 39.6464,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-05",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 81.4396,
-      "weight_pct": 12.5
+      "price": 81.0983,
+      "weight_pct": 11.1
     },
     {
       "date": "2024-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 74.3575,
-      "weight_pct": 12.5
+      "price": 74.1264,
+      "weight_pct": 11.1
     },
     {
       "date": "2024-05",
       "action": "BUY",
       "ticker": "GLD",
       "price": 215.3,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-05",
       "action": "BUY",
       "ticker": "DJP",
       "price": 32.7,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-05",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 67491.4141,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-07",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 536.7391
+      "price": 536.7393
+    },
+    {
+      "date": "2024-07",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 465.6957
     },
     {
       "date": "2024-07",
@@ -5336,13 +6127,13 @@
       "date": "2024-07",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 85.9294
+      "price": 85.5693
     },
     {
       "date": "2024-07",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 75.6442
+      "price": 75.409
     },
     {
       "date": "2024-07",
@@ -5366,56 +6157,69 @@
       "date": "2024-07",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 536.7391,
-      "weight_pct": 14.3
+      "price": 536.7393,
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2024-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 465.6957,
+      "weight_pct": 12.5
     },
     {
       "date": "2024-07",
       "action": "BUY",
       "ticker": "IWM",
       "price": 218.4825,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-07",
       "action": "BUY",
       "ticker": "EEM",
       "price": 41.0283,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-07",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 85.9294,
-      "weight_pct": 14.3
+      "price": 85.5693,
+      "weight_pct": 12.5
     },
     {
       "date": "2024-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 75.6442,
-      "weight_pct": 14.3
+      "price": 75.409,
+      "weight_pct": 12.5
     },
     {
       "date": "2024-07",
       "action": "BUY",
       "ticker": "GLD",
       "price": 226.55,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-07",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 64619.25,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-09",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 560.8179
+      "price": 560.8178
+    },
+    {
+      "date": "2024-09",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 483.1798
     },
     {
       "date": "2024-09",
@@ -5433,13 +6237,13 @@
       "date": "2024-09",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 89.498
+      "price": 89.1229
     },
     {
       "date": "2024-09",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 76.909
+      "price": 76.6699
     },
     {
       "date": "2024-09",
@@ -5457,63 +6261,76 @@
       "date": "2024-09",
       "action": "BUY",
       "ticker": "SPY",
-      "price": 560.8179,
-      "weight_pct": 12.5
+      "price": 560.8178,
+      "weight_pct": 11.1
+    },
+    {
+      "date": "2024-09",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 483.1798,
+      "weight_pct": 11.1
     },
     {
       "date": "2024-09",
       "action": "BUY",
       "ticker": "IWM",
       "price": 216.3195,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-09",
       "action": "BUY",
       "ticker": "EEM",
       "price": 43.808,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-09",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 89.498,
-      "weight_pct": 12.5
+      "price": 89.1229,
+      "weight_pct": 11.1
     },
     {
       "date": "2024-09",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 76.909,
-      "weight_pct": 12.5
+      "price": 76.6699,
+      "weight_pct": 11.1
     },
     {
       "date": "2024-09",
       "action": "BUY",
       "ticker": "GLD",
       "price": 243.06,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-09",
       "action": "BUY",
       "ticker": "DJP",
       "price": 32.24,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-09",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 63329.5,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2024-12",
       "action": "SELL",
       "ticker": "SPY",
       "price": 574.788
+    },
+    {
+      "date": "2024-12",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 506.9239
     },
     {
       "date": "2024-12",
@@ -5531,13 +6348,13 @@
       "date": "2024-12",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 80.7908
+      "price": 80.4522
     },
     {
       "date": "2024-12",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 76.8475
+      "price": 76.6086
     },
     {
       "date": "2024-12",
@@ -5562,55 +6379,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 574.788,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2024-12",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 506.9239,
+      "weight_pct": 12.5
     },
     {
       "date": "2024-12",
       "action": "BUY",
       "ticker": "IWM",
       "price": 217.0305,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-12",
       "action": "BUY",
       "ticker": "EEM",
       "price": 40.6232,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-12",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 76.8475,
-      "weight_pct": 14.3
+      "price": 76.6086,
+      "weight_pct": 12.5
     },
     {
       "date": "2024-12",
       "action": "BUY",
       "ticker": "GLD",
       "price": 242.13,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-12",
       "action": "BUY",
       "ticker": "DJP",
       "price": 32.09,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2024-12",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 93429.2031,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-02",
       "action": "SELL",
       "ticker": "SPY",
       "price": 582.7319
+    },
+    {
+      "date": "2025-02",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 503.8896
     },
     {
       "date": "2025-02",
@@ -5628,7 +6458,7 @@
       "date": "2025-02",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 77.7052
+      "price": 77.4636
     },
     {
       "date": "2025-02",
@@ -5653,62 +6483,75 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 582.7319,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
+    },
+    {
+      "date": "2025-02",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 503.8896,
+      "weight_pct": 11.1
     },
     {
       "date": "2025-02",
       "action": "BUY",
       "ticker": "IWM",
       "price": 210.8327,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-02",
       "action": "BUY",
       "ticker": "EEM",
       "price": 41.9735,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-02",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 85.814,
-      "weight_pct": 12.5
+      "price": 85.4544,
+      "weight_pct": 11.1
     },
     {
       "date": "2025-02",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 77.7052,
-      "weight_pct": 12.5
+      "price": 77.4636,
+      "weight_pct": 11.1
     },
     {
       "date": "2025-02",
       "action": "BUY",
       "ticker": "GLD",
       "price": 263.27,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-02",
       "action": "BUY",
       "ticker": "DJP",
       "price": 33.91,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-02",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 84373.0078,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-03",
       "action": "SELL",
       "ticker": "SPY",
       "price": 550.2626
+    },
+    {
+      "date": "2025-03",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 465.6637
     },
     {
       "date": "2025-03",
@@ -5726,13 +6569,13 @@
       "date": "2025-03",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 84.7802
+      "price": 84.4249
     },
     {
       "date": "2025-03",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 78.0477
+      "price": 77.805
     },
     {
       "date": "2025-03",
@@ -5757,55 +6600,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 550.2626,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2025-03",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 465.6637,
+      "weight_pct": 12.5
     },
     {
       "date": "2025-03",
       "action": "BUY",
       "ticker": "EEM",
       "price": 42.4494,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-03",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 84.7802,
-      "weight_pct": 14.3
+      "price": 84.4249,
+      "weight_pct": 12.5
     },
     {
       "date": "2025-03",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 78.0477,
-      "weight_pct": 14.3
+      "price": 77.805,
+      "weight_pct": 12.5
     },
     {
       "date": "2025-03",
       "action": "BUY",
       "ticker": "GLD",
       "price": 288.14,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-03",
       "action": "BUY",
       "ticker": "DJP",
       "price": 35.31,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-03",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 82548.9141,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-04",
       "action": "SELL",
       "ticker": "SPY",
-      "price": 545.4917
+      "price": 545.4916
+    },
+    {
+      "date": "2025-04",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 472.1682
     },
     {
       "date": "2025-04",
@@ -5817,13 +6673,13 @@
       "date": "2025-04",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 83.6268
+      "price": 83.2763
     },
     {
       "date": "2025-04",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 78.6819
+      "price": 78.4373
     },
     {
       "date": "2025-04",
@@ -5854,14 +6710,14 @@
       "date": "2025-04",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 83.6268,
+      "price": 83.2763,
       "weight_pct": 16.7
     },
     {
       "date": "2025-04",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 78.6819,
+      "price": 78.4373,
       "weight_pct": 16.7
     },
     {
@@ -5895,13 +6751,13 @@
       "date": "2025-05",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 80.9419
+      "price": 80.6027
     },
     {
       "date": "2025-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 78.4815
+      "price": 78.2375
     },
     {
       "date": "2025-05",
@@ -5932,7 +6788,7 @@
       "date": "2025-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 78.4815,
+      "price": 78.2375,
       "weight_pct": 20.0
     },
     {
@@ -5966,7 +6822,7 @@
       "date": "2025-06",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 78.9408
+      "price": 78.6954
     },
     {
       "date": "2025-06",
@@ -5991,62 +6847,75 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 609.5654,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
+    },
+    {
+      "date": "2025-06",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 548.4245,
+      "weight_pct": 11.1
     },
     {
       "date": "2025-06",
       "action": "BUY",
       "ticker": "IWM",
       "price": 213.0154,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-06",
       "action": "BUY",
       "ticker": "EEM",
       "price": 47.3135,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-06",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 83.0982,
-      "weight_pct": 12.5
+      "price": 82.7499,
+      "weight_pct": 11.1
     },
     {
       "date": "2025-06",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 78.9408,
-      "weight_pct": 12.5
+      "price": 78.6954,
+      "weight_pct": 11.1
     },
     {
       "date": "2025-06",
       "action": "BUY",
       "ticker": "GLD",
       "price": 304.83,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-06",
       "action": "BUY",
       "ticker": "DJP",
       "price": 33.98,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-06",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 107135.3359,
-      "weight_pct": 12.5
+      "weight_pct": 11.1
     },
     {
       "date": "2025-11",
       "action": "SELL",
       "ticker": "SPY",
       "price": 676.0958
+    },
+    {
+      "date": "2025-11",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 616.3541
     },
     {
       "date": "2025-11",
@@ -6064,13 +6933,13 @@
       "date": "2025-11",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 86.5225
+      "price": 86.1598
     },
     {
       "date": "2025-11",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 80.4147
+      "price": 80.1647
     },
     {
       "date": "2025-11",
@@ -6095,48 +6964,152 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 676.0958,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2025-11",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 616.3541,
+      "weight_pct": 12.5
     },
     {
       "date": "2025-11",
       "action": "BUY",
       "ticker": "IWM",
       "price": 246.2481,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-11",
       "action": "BUY",
       "ticker": "EEM",
       "price": 53.2767,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-11",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 86.5225,
-      "weight_pct": 14.3
+      "price": 86.1598,
+      "weight_pct": 12.5
     },
     {
       "date": "2025-11",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 80.4147,
-      "weight_pct": 14.3
+      "price": 80.1647,
+      "weight_pct": 12.5
     },
     {
       "date": "2025-11",
       "action": "BUY",
       "ticker": "GLD",
       "price": 387.88,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2025-11",
       "action": "BUY",
       "ticker": "DJP",
       "price": 37.82,
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "SPY",
+      "price": 647.0621
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 575.9462
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "IWM",
+      "price": 246.7671
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "EEM",
+      "price": 56.4963
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "TLT",
+      "price": 84.0145
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "SHY",
+      "price": 80.6166
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "GLD",
+      "price": 430.29
+    },
+    {
+      "date": "2026-03",
+      "action": "SELL",
+      "ticker": "DJP",
+      "price": 48.14
+    },
+    {
+      "date": "2026-03",
+      "action": "BUY",
+      "ticker": "SPY",
+      "price": 647.0621,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2026-03",
+      "action": "BUY",
+      "ticker": "IWM",
+      "price": 246.7671,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2026-03",
+      "action": "BUY",
+      "ticker": "EEM",
+      "price": 56.4963,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2026-03",
+      "action": "BUY",
+      "ticker": "TLT",
+      "price": 84.0145,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2026-03",
+      "action": "BUY",
+      "ticker": "SHY",
+      "price": 80.6166,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2026-03",
+      "action": "BUY",
+      "ticker": "GLD",
+      "price": 430.29,
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2026-03",
+      "action": "BUY",
+      "ticker": "DJP",
+      "price": 48.14,
       "weight_pct": 14.3
     },
     {
@@ -6161,13 +7134,13 @@
       "date": "2026-04",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 83.6597
+      "price": 83.309
     },
     {
       "date": "2026-04",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 81.0222
+      "price": 80.7703
     },
     {
       "date": "2026-04",
@@ -6186,48 +7159,61 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 715.0377,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
+    },
+    {
+      "date": "2026-04",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 666.3126,
+      "weight_pct": 14.3
     },
     {
       "date": "2026-04",
       "action": "BUY",
       "ticker": "IWM",
       "price": 276.5882,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2026-04",
       "action": "BUY",
       "ticker": "EEM",
       "price": 63.6591,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2026-04",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 81.0222,
-      "weight_pct": 16.7
+      "price": 80.7703,
+      "weight_pct": 14.3
     },
     {
       "date": "2026-04",
       "action": "BUY",
       "ticker": "GLD",
       "price": 423.66,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2026-04",
       "action": "BUY",
       "ticker": "DJP",
       "price": 50.43,
-      "weight_pct": 16.7
+      "weight_pct": 14.3
     },
     {
       "date": "2026-05",
       "action": "SELL",
       "ticker": "SPY",
       "price": 752.6671
+    },
+    {
+      "date": "2026-05",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 736.7318
     },
     {
       "date": "2026-05",
@@ -6245,7 +7231,7 @@
       "date": "2026-05",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 81.0843
+      "price": 80.8322
     },
     {
       "date": "2026-05",
@@ -6264,55 +7250,68 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 752.6671,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
+    },
+    {
+      "date": "2026-05",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 736.7318,
+      "weight_pct": 12.5
     },
     {
       "date": "2026-05",
       "action": "BUY",
       "ticker": "IWM",
       "price": 288.9862,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2026-05",
       "action": "BUY",
       "ticker": "EEM",
       "price": 68.2453,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2026-05",
       "action": "BUY",
       "ticker": "TLT",
-      "price": 84.1059,
-      "weight_pct": 14.3
+      "price": 83.7534,
+      "weight_pct": 12.5
     },
     {
       "date": "2026-05",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 81.0843,
-      "weight_pct": 14.3
+      "price": 80.8322,
+      "weight_pct": 12.5
     },
     {
       "date": "2026-05",
       "action": "BUY",
       "ticker": "GLD",
       "price": 417.12,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2026-05",
       "action": "BUY",
       "ticker": "DJP",
       "price": 48.39,
-      "weight_pct": 14.3
+      "weight_pct": 12.5
     },
     {
       "date": "2026-07",
       "action": "SELL",
       "ticker": "SPY",
       "price": 745.1796
+    },
+    {
+      "date": "2026-07",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 687.2739
     },
     {
       "date": "2026-07",
@@ -6330,13 +7329,13 @@
       "date": "2026-07",
       "action": "SELL",
       "ticker": "TLT",
-      "price": 81.2799
+      "price": 80.9393
     },
     {
       "date": "2026-07",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 81.2635
+      "price": 81.0109
     },
     {
       "date": "2026-07",
@@ -6355,41 +7354,54 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 745.1796,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2026-07",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 687.2739,
+      "weight_pct": 16.7
     },
     {
       "date": "2026-07",
       "action": "BUY",
       "ticker": "IWM",
       "price": 290.4414,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2026-07",
       "action": "BUY",
       "ticker": "EEM",
       "price": 64.09,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2026-07",
       "action": "BUY",
       "ticker": "SHY",
-      "price": 81.2635,
-      "weight_pct": 20.0
+      "price": 81.0109,
+      "weight_pct": 16.7
     },
     {
       "date": "2026-07",
       "action": "BUY",
       "ticker": "DJP",
       "price": 47.38,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2026-09",
       "action": "SELL",
       "ticker": "SPY",
       "price": 762.63
+    },
+    {
+      "date": "2026-09",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 739.77
     },
     {
       "date": "2026-09",
@@ -6407,7 +7419,7 @@
       "date": "2026-09",
       "action": "SELL",
       "ticker": "SHY",
-      "price": 80.959
+      "price": 80.7073
     },
     {
       "date": "2026-09",
@@ -6420,35 +7432,157 @@
       "action": "BUY",
       "ticker": "SPY",
       "price": 762.63,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2026-09",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 739.77,
+      "weight_pct": 16.7
     },
     {
       "date": "2026-09",
       "action": "BUY",
       "ticker": "IWM",
       "price": 277.89,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2026-09",
       "action": "BUY",
       "ticker": "EEM",
       "price": 66.79,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2026-09",
       "action": "BUY",
       "ticker": "DJP",
       "price": 51.52,
-      "weight_pct": 20.0
+      "weight_pct": 16.7
     },
     {
       "date": "2026-09",
       "action": "BUY",
       "ticker": "BTC-USD",
       "price": 83553.8516,
+      "weight_pct": 16.7
+    },
+    {
+      "date": "2026-10",
+      "action": "SELL",
+      "ticker": "SPY",
+      "price": 755.72
+    },
+    {
+      "date": "2026-10",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 690.49
+    },
+    {
+      "date": "2026-10",
+      "action": "SELL",
+      "ticker": "IWM",
+      "price": 279.33
+    },
+    {
+      "date": "2026-10",
+      "action": "SELL",
+      "ticker": "EEM",
+      "price": 61.04
+    },
+    {
+      "date": "2026-10",
+      "action": "SELL",
+      "ticker": "DJP",
+      "price": 51.28
+    },
+    {
+      "date": "2026-10",
+      "action": "SELL",
+      "ticker": "BTC-USD",
+      "price": 77434.75
+    },
+    {
+      "date": "2026-10",
+      "action": "BUY",
+      "ticker": "SPY",
+      "price": 755.72,
       "weight_pct": 20.0
+    },
+    {
+      "date": "2026-10",
+      "action": "BUY",
+      "ticker": "QQQ",
+      "price": 690.49,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2026-10",
+      "action": "BUY",
+      "ticker": "IWM",
+      "price": 279.33,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2026-10",
+      "action": "BUY",
+      "ticker": "EEM",
+      "price": 61.04,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2026-10",
+      "action": "BUY",
+      "ticker": "DJP",
+      "price": 51.28,
+      "weight_pct": 20.0
+    },
+    {
+      "date": "2026-11",
+      "action": "SELL",
+      "ticker": "SPY",
+      "price": 732.92
+    },
+    {
+      "date": "2026-11",
+      "action": "SELL",
+      "ticker": "QQQ",
+      "price": 658.15
+    },
+    {
+      "date": "2026-11",
+      "action": "SELL",
+      "ticker": "IWM",
+      "price": 273.6
+    },
+    {
+      "date": "2026-11",
+      "action": "SELL",
+      "ticker": "EEM",
+      "price": 59.76
+    },
+    {
+      "date": "2026-11",
+      "action": "SELL",
+      "ticker": "DJP",
+      "price": 45.91
+    },
+    {
+      "date": "2026-11",
+      "action": "BUY",
+      "ticker": "IWM",
+      "price": 273.6,
+      "weight_pct": 50.0
+    },
+    {
+      "date": "2026-11",
+      "action": "BUY",
+      "ticker": "DJP",
+      "price": 45.91,
+      "weight_pct": 50.0
     }
   ]
 }
