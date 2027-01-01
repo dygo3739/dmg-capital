@@ -1,4 +1,4 @@
-# ETF + Bitcoin Rotation Backtest — December 02, 2026
+# ETF + Bitcoin Rotation Backtest — January 01, 2027
 
 **Signal:** CallingMarkets 2-of-3 (EMA20/55, RSI14>EMA, MACD) on monthly bars  
 **Universe:** SPY, QQQ, IWM, EEM, TLT, SHY, GLD, DJP, BTC-USD  
@@ -13,7 +13,7 @@
 | CAGR | +13.22% | +13.14% | +50.85% |
 | Sharpe | 0.898 | — | — |
 | Max Drawdown | -21.53% | — | — |
-| End Value ($100k start) | $457,849 | — | — |
+| End Value ($100k start) | $457,848 | — | — |
 | Trades | 448 | — | — |
 
 ## Time Allocation
